@@ -153,7 +153,8 @@ This dashboard helps stakeholders:
 
 ------------------------------------------------------------------------
 
-## Author
+## 👤 Author
 
-Created as a Power BI portfolio project showcasing data analytics,
-visualization, and dashboard development skills.
+**Nitin Tushir**
+
+Power BI | Data Analytics | Business Intelligence Projects
