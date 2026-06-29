@@ -132,6 +132,12 @@ year - State - Electric vehicle type - Electric range - CAFV eligibility
 
 ------------------------------------------------------------------------
 
+## Project Screenshot
+
+<img width="605" height="341" alt="image" src="https://github.com/user-attachments/assets/7c8368d3-4dbd-4a61-9e5b-4f700979bfa8" />
+
+------------------------------------------------------------------------
+
 ## Business Insights
 
 This dashboard helps stakeholders:
